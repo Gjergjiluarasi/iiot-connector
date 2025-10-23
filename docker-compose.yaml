@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  iiot-server:
+    build: .
+    image: iiot-server
+    environment:
+      - IIOT_PROTOCOL=opcua  # or mqtt
+      - PROCESS_VARIABLES_FILE_PATH=/app/process_variables.json
+      - LOGFILE=/app/logs/connector_iiot.log
+      - LOGGING_LEVEL=CRITICAL
+      - DISPLAY=${DISPLAY}
+      - XAUTHORITY=/root/.Xauthority
+      - XDG_RUNTIME_DIR=/tmp/runtime-root
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix
+      - ${HOME}/.Xauthority:/root/.Xauthority:ro
+    hostname: iiot-server
+    ports:
+      - "4840:4840"     # OPC UA
+      # - "1883:1883"     # MQTT (if broker was here too)

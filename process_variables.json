@@ -1,0 +1,89 @@
+{
+  "process_variables": [
+    {
+      "name": "X",
+      "type": "float",
+      "size": 1  
+    },
+    {
+      "name": "Y",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "Z",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "A",
+      "type": "float",
+      "size": 1,
+      "description": "Robot A angle in degrees (rotation around X-axis)"
+    },
+    {
+      "name": "B",
+      "type": "float",
+      "size": 1,
+      "description": "Robot B angle in degrees (rotation around Y-axis)"
+    },
+    {
+      "name": "C",
+      "type": "float",
+      "size": 1,
+      "description": "Robot C angle in degrees (rotation around Z-axis)"
+    },
+    {
+      "name": "program_start",
+      "type": "float",
+      "size": 1,
+      "description": "program start status (0.0 = not started, 1.0 = started)"
+    },
+    {
+      "name": "temperature_sensor_Celsius",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "temperature_reference_Celsius",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "timestamp",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "counter",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "voltage_sensor_V",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "current_sensor_A",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "speed_mm_per_min",
+      "type": "float",
+      "size": 1
+    },
+    {
+      "name": "filler",
+      "type": "bool",
+      "size": 1
+    },
+    {
+      "name": "save_camera_frames_trigger",
+      "type": "bool",
+      "size": 1,
+      "description": "Trigger flag to start saving camera frames on rising edge"
+    }
+  ]
+}
